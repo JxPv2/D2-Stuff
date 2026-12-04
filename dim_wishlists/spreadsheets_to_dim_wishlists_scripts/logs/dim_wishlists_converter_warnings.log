@@ -1990,3 +1990,6 @@
 2026-12-03 17:40:42,279 [INFO] -> ================================================================================
   2026-12-03 17:40:42,324 [INFO] -> Processing 'aegis_boss-damage_spreadsheet_data_scraped.json' (Reason: wishlist_update_required is set to true)...
     2026-12-03 17:40:42,325 [INFO] -> Parsing nested ledger tab: 'Equipment (WIP)'
+2026-12-04 12:12:01,761 [INFO] -> ================================================================================
+2026-12-04 12:12:01,762 [INFO] -> 🚀 Launching Isolated DIM Wishlist Text Generation Pipeline...
+2026-12-04 12:12:01,762 [INFO] -> ================================================================================
