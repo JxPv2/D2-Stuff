@@ -1262,3 +1262,7 @@
 2026-12-06 04:59:14,305 [INFO] [aegis_speedrunner] -> 🚀 Initializing Data Extraction Pipeline Engine: [aegis_speedrunner]
 2026-12-06 04:59:14,305 [INFO] [aegis_speedrunner] -> ================================================================================
   2026-12-06 04:59:14,305 [INFO] [aegis_speedrunner] -> 🟩 Speedrunner data profiles match registry definitions. Scraping skipped.
+2026-12-06 16:43:22,671 [INFO] [aegis_speedrunner] -> ================================================================================
+2026-12-06 16:43:22,672 [INFO] [aegis_speedrunner] -> 🚀 Initializing Data Extraction Pipeline Engine: [aegis_speedrunner]
+2026-12-06 16:43:22,672 [INFO] [aegis_speedrunner] -> ================================================================================
+  2026-12-06 16:43:22,672 [INFO] [aegis_speedrunner] -> 🟩 Speedrunner data profiles match registry definitions. Scraping skipped.
