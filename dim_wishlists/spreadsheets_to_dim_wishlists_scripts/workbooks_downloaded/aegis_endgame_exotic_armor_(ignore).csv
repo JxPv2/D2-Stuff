@@ -1,23 +1,84 @@
 ARMOR,,INFO,,,ANALYSIS,,,,,,KEY,
 🖼️,Name,Season,Class,Description,DPS,Offense,Defense,Utility,Usage,Tier,,
+,Aeon Swift,2,H,"Force: allied 20% mark on majors + stat buff + allied non-sect grenade/melee fill over 3s on crits
+Insight: 3.75% orb on 2 crit kills, allied special/power ammo + non-sect ?% super on elite/miniboss+ finisher (3s ICD)
+Vigor: 40% DR for 10/15s + 100%/25% class on ally revive/death, 25% DR + 15% class (non-sect) for critical allies within 10m",✖,✖,!,▲,"essentially just guaranteed ammo even when using Benevolent Finisher, some interesting but outclassed team ability regen ideas",C,✔,Optimal
+,Assassin's Cowl,8,H,Invisibility for 7-13s and 67 HP on powered melee kill or finisher (+1 tier if finisher),✖,✖,▲,✖,"outclassed survivability option, more specialized picks better now",C,▲,Viable
+,Athrys's Embrace,12,H,"Weighted Throwing Knife gets second bounce
+3 crits within 2.5s of each gives 4x Unstoppable knife damage and 50 Melee for 10s (5s extensions up to 30s) until melee hits",✖,!,✖,✖,"12P loop is vastly outdated, has issues with add clear, provides no defensive benefits",C,!,Situational
+,Balance of Power,24,H,"Threaded Specter gets 50% DR, 67% duration, 2 perched threadlings, and removes user from radar within 15m
+0.5x class regen for 19s on class usage",✖,✖,✖,✖,"only ""real"" use is stacking clones in super for nuke, class regen reduction is awful",F,✖,Wasted
+,Blight Ranger,16,H,"Arc Staff blocking doesn't consume energy, reflections do 5x damage and give ?% super refund, and partial refund on early end
+675-2700 damage 10m blinding arc explosion and x4 arc surge for 21s on super deactivation after reflecting projectiles",✖,!,!,✖,"not awful super spam in current artifact meta, but still largely gimmicky",C,no ordering within tiers,
+,Caliban's Hand,17,H,"Proximity Explosive Knife does 60 scorch on explosion and ignites on kill
+7% melee per scorch tick, 625% melee regen for 14s on knife usage until explosion
+melee refund on ignition kill",✖,▲,✖,✖,"decently refreshable add clear loop with current ability uptime, just not insanely potent and zero defensive benefits",C,,
+,Celestial Nighthawk,1,H,"single shot Golden Gun with guaranteed ignition on hit, 33% super refund and 400 damage ?m explosion on kill
+1.5-4.5% Golden Gun super on crit kill",✔,!,✖,✖,"needed for highest swap DPS super in the game, also transforms Still Hunt drastically, usable for roam but not great",A,,
+,Cyrtarachne's Facade,20,H,"Woven Mail for 10s and 7 HP on grapple
+30% flinch resist and 17 HP on kill with Woven Mail",✖,✖,▲,✖,"very consistent Woven Mail uptime, arguably not as needed in current sandbox and does very little outside of one function",B,,
+,Foetracer,1,H,"x4 partially on-refreshable ability-matched surge and enemy mark for 16s on ability damage to elite+
+subclass-matched pickup on marked kill",!,✖,✖,!,"non-refreshable nature makes surges borderline annoying, provides too little offensively to be useful for roam",C,,
 ,Fortune's Favor,28,H,"6.6 Void Overshield HP/s on kill or no damage for 4.5s at full health until interrupted
 25-30 stability/handling, -5%-15% accuracy cone, 15-20% damage with any overshield
-50 mobility and 2m slide distance for 5s on overshield break if enemy killed during overshield",✔,▲,✔,!,"BiS for weapon damage, highly beneficial for weapon roam, excellent defensive uptime, stat bonuses nice too",S,✔,Optimal
-,Shards of Galanor,4,H,"5% Blade Barrage super on solar melee kill (3s ICD)
-up to 50% Blade Barrage refund based on hits (up to 9)
-25% Blade Barrage damage, up to two ~6000 damage shrapnel-releasing explosions",✔,▲,✖,!,"enables BiS damage super for most cases on hunter, also fairly easy to spam supers in lower-tier content for roam",S,▲,Viable
-,Celestial Nighthawk,1,H,"single shot Golden Gun with guaranteed ignition on hit, 33% super refund and 400 damage ?m explosion on kill
-1.5-4.5% Golden Gun super on crit kill",✔,!,✖,✖,"needed for highest swap DPS super in the game, also transforms Still Hunt drastically, usable for roam but not great",A,!,Situational
+50 mobility and 2m slide distance for 5s on overshield break if enemy killed during overshield",✔,▲,✔,!,"BiS for weapon damage, highly beneficial for weapon roam, excellent defensive uptime, stat bonuses nice too",S,,
+,Fr0st-EE5,1,H,"2x grenade/melee/class regen while sprinting
+Frost Armor stack every 3s of sprinting after sprinting for 1.5s
+x3 stasis surge during Frost Armor",✖,!,✖,▲,"basically just used for ability regen in optimized content after draining energy, otherwise not really relevant",C,,
+,Gemini Jester,2,H,23m disorient fo 5s on class usage,✖,✖,!,✖,technically positive effect but no real reason to ever use in PvE,F,,
 ,Gifted Conviction,24,H,"3 200 damage jolting tracking arc projectiles on Ascension or Tempest Strike usage
-Resist stack for 10s (4 stacks max) on jolt within 18m",✖,!,▲,!,"generic resist causes problems with some mods/set bonuses, otherwise extremely high uptime Resist x4, Swordscension",A,✖,Wasted
+Resist stack for 10s (4 stacks max) on jolt within 18m",✖,!,▲,!,"generic resist causes problems with some mods/set bonuses, otherwise extremely high uptime Resist x4, Swordscension",A,,
+,Graviton Forfeit,2,H,"Invisibility gains 2s duration
+2.66-6x grenade/melee regen and 1.67-3x class regen for 7s (timer runs while visible, 3 stacks, gained on invisibility)
+15 Void Overshield HP for 7.5-11.25s upon getting 3 stacks or gaining invisibility at 3 stacks",✖,✖,✔,!,basically just guaranteed survivability on invisibility builds with no offensive amplification besides ability uptime,B,,
+,Gwisin Vest,4,H,"non-cloaking 5m weakening cloud underfoot on invisibility end within 15m of enemy
+5-28% Spectral Blades super refund based on kills/hits",✖,✖,✖,✖,empowers pretty mediocre super and weaken cloud below feet is pretty useless,D,,
+,Gyrfalcon's Hauberk,18,H,"Volatile Rounds for 9s on invisibility end
+35% damage for 6s and 6x class regen then 40 HP Void Overshield on class usage on finisher while invisible",✖,!,!,!,"input to output ratio is way off balance for modern sandbox, Volatile Rounds is extremely easy to access now too",D,,
+,Khepri's Sting,7,H,30% melee and weakening cloud on weakened kill with void melee equipped,✖,!,!,▲,"great for chaining Phantom Surge and weakening clouds, just doesn't scale well into harder content",B,,
+,Knucklehead Radar,1,H,"20 AE and radar during ADS, enhanced radar while crouched
+damage to non-refreshable mark enemies for 3s, 1% damage per percent below 30% marked enemy health",!,✖,✖,✖,"formerly used for final stands, has buff uptime issues especially on low RoF weapons, otherwise basically useless",D,,
+,Liar's Handshake,6,H,+400% melee and 80 HP on melee hit within 3s of taking melee damage or powered melee hit,✖,!,!,✖,"outclassed by class item version on prismatic, worse than Tempest Strike on arc",C,,
+,Lucky Pants,1,H,"100 ready handling, 0.2x ready/stow duration, -30% accuracy cone for 6s, 20 AE, and 2m slide if HC readied
+45% damage per stack (30% for Uncivil, up to 10 stacks), 10s ICD if stacks reach 7",!,!,✖,✖,"doesn't provide outlier boss DPS any more, difficult to stay under 7 stacks or annoying to deal with ICD for roam burst",C,,
+,Lucky Raspberry,1,H,"arcbolts get second 5 enemy chain, jolting on hit
+20% arcbolt grenade on jolt (10% on jolt chain damage)",✖,!,✖,✖,high uptime and no damage amp on an ability that scales poorly,C,,
 ,Mask of Bakris,12,H,"replaces dodge with shift if arc or stasis super equipped
 12m shift and 10% arc/stasis/LoW damage per stack on class usage (3 stacks)
-10% damage to stasis-debuffed targetsm, 60% class on kill, no natural class regen while shift active",!,✔,!,!,"insane nearly 1.5x stackable weapon damage boost, high uptime on class-driven aspects, escape tool from shift",A,no ordering within tiers,
+10% damage to stasis-debuffed targetsm, 60% class on kill, no natural class regen while shift active",!,✔,!,!,"insane nearly 1.5x stackable weapon damage boost, high uptime on class-driven aspects, escape tool from shift",A,,
 ,Mask of Fealty,25,H,"small stasis crystal on 1st/3rd Withering Blade bounce, 7.5% melee on every bounce
 fan of 3 blades that spawn small crystals on impact upon breaking crystal with Withering Blade",✖,✔,✖,▲,"extremely high crystal spam uptime with current artifacts, also scales into GM+ content",A,,
+,Mechaneer's Tricksleeves,1,H,"50 AE, 100 handling, 100 reload to sidearms
+2x damage and 0.9x reload duration to sidearms if readied while crit, 5s linger on shield recovery, 3s extensions up to 5s on kill",✖,!,✖,!,"requires self-sabotage to be usable, doesn't benefit a meta damage profile",F,,
+,Moirai,27,H,"tangle return and detonation on tangle hit with Threaded Spike if caught
+727 9m strand melee explosion around user if not caught
+25% melee refund when catching non-tangle hit Threaded Spike",!,▲,✖,!,doubles tangle uptime and increases Threaded Spike uptime for GoA Whirling builds,B,,
+,Mothkeeper's Wraps,22,H,"1-3 stacks on kill, granting 2 moth charges at 6 stacks, 6s ICD on last moth usage
+2 target-matching moths released on impact based on closest 2 targets within 20m
+moths have different effects (void: 22.5 Void Overshield HP, arc: 473 damage 4m blinding arc grenade)",✖,!,!,!,"solid with Ex Diris for slow-paced blind gameplay with gradual overshields from frequent moths, not very lethal",C,,
+,Oathkeeper,4,H,"40 AE, 10 draw time, 50% flinch resist, and infinite perfect draw for bows
+up to 3x bow impact damage after 2s hold after 0.35s of full draw (ends after 4s hold)",✖,✖,✖,✖,"ROI on holding draw on bows is awful compared to just firing them more, provides nothing else",F,,
+,Omnioculus,13,H,"extra Snare Bomb charge
+allied Resist x4 and health regen start during Void Invisibility
+30/60% melee per ally made invisible (On the Prowl/Snare Bomb)",✖,✖,▲,✖,"completely outclassed by Graviton, DR when unnecessary and no linger, zero offensive benefits",D,,
+,Ophidia Spathe,3,H,"extra simultaneously-charged solar melee charge, 5% repeat animation
+1.67/2.33/3x throwing knife damage for 5s on throwing knife kill (refreshes on gambler's dodge)",✖,!,✖,✖,"basically higher uptime Athrys's, still almost explicitly single target, no other utility",C,,
+,Orpheus Rig,1,H,"10% to all abilities and up to 50% super refund (8 enemies) for each tethered enemy using Deadfall Tether
+4s super duration and extra volley using Moebius Quiver",✔,✖,✖,▲,"most consistent exotic option for Moebius Quiver damage strategies, looping super in modern sandbox is very easy too",B,,
 ,Radiant Dance Machines,15,H,"20 AE to primary weapons and lots of PvP stats buffs if hip-firing primaries
 34-100% class on primary kill, up to 2 extra class charges on 3 minors or 1 elite+ kill withinn 6s",✖,!,▲,▲,basically permanent dodge uptime if using a primary,A,,
+,Raiden Flux,1,H,up to 174% damage and 60% slower passive drain for Arc Staff,!,✖,✖,✖,"solid buffs to a completely outclassed super, no neutral benefits",D,,
+,Raiju's Harness,10,H,"650 damage ?m jolting lightning and Amplified to allies within ?m on Gathering Storm cast
+up to 50% refund based on lightning kills during cast animation
+1-4% Gathering Storm super on arc-debuffed kill",✖,✖,✖,✖,"significantly worse than SES for damage, inconsistent super gains for a useless super, awful refund condition too",D,,
 ,Relativism,24,H,"ability uptime (HoIL), super amp (SES), melee buffing (Syntho), splash on melee (Caliban), Woven Mail (Cyrt), super refund (Galanor), enemy damage reduction (Renewal), GPG buffing (Verity), healing (Wormhusk)",✖,▲,✔,▲,"extremely versatile, great for survivability, doesn't have a truly nuclear offensive option and doesn't excel in DPS though",A,,
+,Renewal Grasps,16,H,"1.25x (1.75x with ToW) radius for slowing field, upgrades crystal (nothing > medium, medium > large with ToW)
+enemies inside field deal 0.5x damage, instant Frost Armor stack, then one every 0.5s inside field",✖,✖,✔,▲,"high uptime zone of safety for team, no offensive benefits and overshadowed by Relativism version",B,,
+,Sealed Ahamkara Grasps,3,H,"35% damage, 100 handling, 50 AE for 7s and stowed refill after powered melee kill or finisher
+refreshes timer on swap after weapon kill with buff already active",✖,!,✖,!,"has decent uptime, non-stackable and playstyle is a little awkward, input to output ratio is off like Gyrfalcon's",C,,
+,Shards of Galanor,4,H,"5% Blade Barrage super on solar melee kill (3s ICD)
+up to 50% Blade Barrage refund based on hits (up to 9)
+25% Blade Barrage damage, up to two ~6000 damage shrapnel-releasing explosions",✔,▲,✖,!,"enables BiS damage super for most cases on hunter, also fairly easy to spam supers in lower-tier content for roam",S,,
 ,Shinobu's Vow,2,H,"extra skip grenade charge, skips chase more aggressively and give 4.2% grenade and x1 Bolt Charge per hit
 5% skip grenade per Bolt Charge stack gained
 80 HP to allies within 20m, 35% grenade, 5 more seekers and extra bounce on next skip when reaching x10 Bolt Charge",✖,▲,▲,▲,"extremely consistent and high uptime Bolt Charge spam abuse, just not extremely lethal",A,,
@@ -25,53 +86,16 @@ fan of 3 blades that spawn small crystals on impact upon breaking crystal with W
 35-60 reload, 0.95-0.9x reload duration, 15-30 handling for 15s (refresh on dodge)
 20% class on filling on-hit counter with Tight Fit active
 ",▲,!,▲,▲,"on-hit aggressive dodge regen, has offensive potential with Crackshot, also usable for fast regening supers during damage",A,,
-,Cyrtarachne's Facade,20,H,"Woven Mail for 10s and 7 HP on grapple
-30% flinch resist and 17 HP on kill with Woven Mail",✖,✖,▲,✖,"very consistent Woven Mail uptime, arguably not as needed in current sandbox and does very little outside of one function",B,,
-,Graviton Forfeit,2,H,"Invisibility gains 2s duration
-2.66-6x grenade/melee regen and 1.67-3x class regen for 7s (timer runs while visible, 3 stacks, gained on invisibility)
-15 Void Overshield HP for 7.5-11.25s upon getting 3 stacks or gaining invisibility at 3 stacks",✖,✖,✔,!,basically just guaranteed survivability on invisibility builds with no offensive amplification besides ability uptime,B,,
-,Khepri's Sting,7,H,30% melee and weakening cloud on weakened kill with void melee equipped,✖,!,!,▲,"great for chaining Phantom Surge and weakening clouds, just doesn't scale well into harder content",B,,
-,Moirai,27,H,"tangle return and detonation on tangle hit with Threaded Spike if caught
-727 9m strand melee explosion around user if not caught
-25% melee refund when catching non-tangle hit Threaded Spike",!,▲,✖,!,doubles tangle uptime and increases Threaded Spike uptime for GoA Whirling builds,B,,
-,Orpheus Rig,1,H,"10% to all abilities and up to 50% super refund (8 enemies) for each tethered enemy using Deadfall Tether
-4s super duration and extra volley using Moebius Quiver",✔,✖,✖,▲,"most consistent exotic option for Moebius Quiver damage strategies, looping super in modern sandbox is very easy too",B,,
-,Renewal Grasps,16,H,"1.25x (1.75x with ToW) radius for slowing field, upgrades crystal (nothing > medium, medium > large with ToW)
-enemies inside field deal 0.5x damage, instant Frost Armor stack, then one every 0.5s inside field",✖,✖,✔,▲,"high uptime zone of safety for team, no offensive benefits and overshadowed by Relativism version",B,,
-,Star-Eater Scales,14,H,"2% extra super on orb pickup (decreased to 0.5% with Golden Gun)
-up to 200 HP and 70% super damage for 14s based on orb pickups while super full (up to 6)
-100 HP overshield for 16s on super cast if at max stacks",▲,✖,✖,▲,"enables aggressive super farming strategies, can be used in place of Galanor for single super phases with scaling concerns",B,,
-,Aeon Swift,2,H,"Force: allied 20% mark on majors + stat buff + allied non-sect grenade/melee fill over 3s on crits
-Insight: 3.75% orb on 2 crit kills, allied special/power ammo + non-sect ?% super on elite/miniboss+ finisher (3s ICD)
-Vigor: 40% DR for 10/15s + 100%/25% class on ally revive/death, 25% DR + 15% class (non-sect) for critical allies within 10m",✖,✖,!,▲,"essentially just guaranteed ammo even when using Benevolent Finisher, some interesting but outclassed team ability regen ideas",C,,
-,Assassin's Cowl,8,H,Invisibility for 7-13s and 67 HP on powered melee kill or finisher (+1 tier if finisher),✖,✖,▲,✖,"outclassed survivability option, more specialized picks better now",C,,
-,Athrys's Embrace,12,H,"Weighted Throwing Knife gets second bounce
-3 crits within 2.5s of each gives 4x Unstoppable knife damage and 50 Melee for 10s (5s extensions up to 30s) until melee hits",✖,!,✖,✖,"12P loop is vastly outdated, has issues with add clear, provides no defensive benefits",C,,
-,Blight Ranger,16,H,"Arc Staff blocking doesn't consume energy, reflections do 5x damage and give ?% super refund, and partial refund on early end
-675-2700 damage 10m blinding arc explosion and x4 arc surge for 21s on super deactivation after reflecting projectiles",✖,!,!,✖,"not awful super spam in current artifact meta, but still largely gimmicky",C,,
-,Caliban's Hand,17,H,"Proximity Explosive Knife does 60 scorch on explosion and ignites on kill
-7% melee per scorch tick, 625% melee regen for 14s on knife usage until explosion
-melee refund on ignition kill",✖,▲,✖,✖,"decently refreshable add clear loop with current ability uptime, just not insanely potent and zero defensive benefits",C,,
-,Foetracer,1,H,"x4 partially on-refreshable ability-matched surge and enemy mark for 16s on ability damage to elite+
-subclass-matched pickup on marked kill",!,✖,✖,!,"non-refreshable nature makes surges borderline annoying, provides too little offensively to be useful for roam",C,,
-,Fr0st-EE5,1,H,"2x grenade/melee/class regen while sprinting
-Frost Armor stack every 3s of sprinting after sprinting for 1.5s
-x3 stasis surge during Frost Armor",✖,!,✖,▲,"basically just used for ability regen in optimized content after draining energy, otherwise not really relevant",C,,
-,Liar's Handshake,6,H,+400% melee and 80 HP on melee hit within 3s of taking melee damage or powered melee hit,✖,!,!,✖,"outclassed by class item version on prismatic, worse than Tempest Strike on arc",C,,
-,Lucky Pants,1,H,"100 ready handling, 0.2x ready/stow duration, -30% accuracy cone for 6s, 20 AE, and 2m slide if HC readied
-45% damage per stack (30% for Uncivil, up to 10 stacks), 10s ICD if stacks reach 7",!,!,✖,✖,"doesn't provide outlier boss DPS any more, difficult to stay under 7 stacks or annoying to deal with ICD for roam burst",C,,
-,Lucky Raspberry,1,H,"arcbolts get second 5 enemy chain, jolting on hit
-20% arcbolt grenade on jolt (10% on jolt chain damage)",✖,!,✖,✖,high uptime and no damage amp on an ability that scales poorly,C,,
-,Mothkeeper's Wraps,22,H,"1-3 stacks on kill, granting 2 moth charges at 6 stacks, 6s ICD on last moth usage
-2 target-matching moths released on impact based on closest 2 targets within 20m
-moths have different effects (void: 22.5 Void Overshield HP, arc: 473 damage 4m blinding arc grenade)",✖,!,!,!,"solid with Ex Diris for slow-paced blind gameplay with gradual overshields from frequent moths, not very lethal",C,,
-,Ophidia Spathe,3,H,"extra simultaneously-charged solar melee charge, 5% repeat animation
-1.67/2.33/3x throwing knife damage for 5s on throwing knife kill (refreshes on gambler's dodge)",✖,!,✖,✖,"basically higher uptime Athrys's, still almost explicitly single target, no other utility",C,,
-,Sealed Ahamkara Grasps,3,H,"35% damage, 100 handling, 50 AE for 7s and stowed refill after powered melee kill or finisher
-refreshes timer on swap after weapon kill with buff already active",✖,!,✖,!,"has decent uptime, non-stackable and playstyle is a little awkward, input to output ratio is off like Gyrfalcon's",C,,
 ,St0mp-EE5,1,H,"30% DR while airborne
 2m slide
 enhanced jumps",✖,✖,✖,▲,"basically just for movement, airborne DR is a nice touch",C,,
+,Star-Eater Scales,14,H,"2% extra super on orb pickup (decreased to 0.5% with Golden Gun)
+up to 200 HP and 70% super damage for 14s based on orb pickups while super full (up to 6)
+100 HP overshield for 16s on super cast if at max stacks",▲,✖,✖,▲,"enables aggressive super farming strategies, can be used in place of Galanor for single super phases with scaling concerns",B,,
+,The Bombardiers,9,H,440 damage 7m elemental-based explosion 1.5s after class usage,✖,✖,✖,!,"unhelpful debuff location, doesn't provide any class uptime to assist with gameplay loop",D,,
+,The Dragon's Shadow,1,H,"10 stability, 25 handling, 0.95x ready/stow duration
+reloads all weapons and picks up ammo within 15m on class usage
+25 stability, 35 handling, 0.9x ready/stow duration, 0.5m sprint, 2m slide, -34% ADS penalty, 50 Super for 15s on class usage",✖,✖,✖,!,basically just SLS with less relevant stat buffs,D,,
 ,The Sixth Coyote,4,H,"extra class ability charge
 extra Reaper mod",✖,✖,✖,!,completely outclassed by SLS and RDMs,C,,
 ,Triton Vice,21,H,"1 overflow ammo to mag (up to 2x) on glaive melee kill
@@ -83,30 +107,6 @@ Burning Souls stack for 10s (3 stacks) after 3 minor or 1 elite kills within 3s,
 ,Young Ahamkara's Spine,1,H,"Fastball mod
 14% tripmine explosion damage, radius increased to 14m, 30s duration, 70 HP
 30% tripmine grenade on grenade/melee hits (0.3s ICD), 10% on Crackshot hits",✖,!,✖,✖,"high uptime but damage isn't that impressive, isn't lethal enough to offset lack of defensive benefits",C,,
-,Gwisin Vest,4,H,"non-cloaking 5m weakening cloud underfoot on invisibility end within 15m of enemy
-5-28% Spectral Blades super refund based on kills/hits",✖,✖,✖,✖,empowers pretty mediocre super and weaken cloud below feet is pretty useless,D,,
-,Gyrfalcon's Hauberk,18,H,"Volatile Rounds for 9s on invisibility end
-35% damage for 6s and 6x class regen then 40 HP Void Overshield on class usage on finisher while invisible",✖,!,!,!,"input to output ratio is way off balance for modern sandbox, Volatile Rounds is extremely easy to access now too",D,,
-,Knucklehead Radar,1,H,"20 AE and radar during ADS, enhanced radar while crouched
-damage to non-refreshable mark enemies for 3s, 1% damage per percent below 30% marked enemy health",!,✖,✖,✖,"formerly used for final stands, has buff uptime issues especially on low RoF weapons, otherwise basically useless",D,,
-,Omnioculus,13,H,"extra Snare Bomb charge
-allied Resist x4 and health regen start during Void Invisibility
-30/60% melee per ally made invisible (On the Prowl/Snare Bomb)",✖,✖,▲,✖,"completely outclassed by Graviton, DR when unnecessary and no linger, zero offensive benefits",D,,
-,Raiden Flux,1,H,up to 174% damage and 60% slower passive drain for Arc Staff,!,✖,✖,✖,"solid buffs to a completely outclassed super, no neutral benefits",D,,
-,Raiju's Harness,10,H,"650 damage ?m jolting lightning and Amplified to allies within ?m on Gathering Storm cast
-up to 50% refund based on lightning kills during cast animation
-1-4% Gathering Storm super on arc-debuffed kill",✖,✖,✖,✖,"significantly worse than SES for damage, inconsistent super gains for a useless super, awful refund condition too",D,,
-,The Bombardiers,9,H,440 damage 7m elemental-based explosion 1.5s after class usage,✖,✖,✖,!,"unhelpful debuff location, doesn't provide any class uptime to assist with gameplay loop",D,,
-,The Dragon's Shadow,1,H,"10 stability, 25 handling, 0.95x ready/stow duration
-reloads all weapons and picks up ammo within 15m on class usage
-25 stability, 35 handling, 0.9x ready/stow duration, 0.5m sprint, 2m slide, -34% ADS penalty, 50 Super for 15s on class usage",✖,✖,✖,!,basically just SLS with less relevant stat buffs,D,,
-,Balance of Power,24,H,"Threaded Specter gets 50% DR, 67% duration, 2 perched threadlings, and removes user from radar within 15m
-0.5x class regen for 19s on class usage",✖,✖,✖,✖,"only ""real"" use is stacking clones in super for nuke, class regen reduction is awful",F,,
-,Gemini Jester,2,H,23m disorient fo 5s on class usage,✖,✖,!,✖,technically positive effect but no real reason to ever use in PvE,F,,
-,Mechaneer's Tricksleeves,1,H,"50 AE, 100 handling, 100 reload to sidearms
-2x damage and 0.9x reload duration to sidearms if readied while crit, 5s linger on shield recovery, 3s extensions up to 5s on kill",✖,!,✖,!,"requires self-sabotage to be usable, doesn't benefit a meta damage profile",F,,
-,Oathkeeper,4,H,"40 AE, 10 draw time, 50% flinch resist, and infinite perfect draw for bows
-up to 3x bow impact damage after 2s hold after 0.35s of full draw (ends after 4s hold)",✖,✖,✖,✖,"ROI on holding draw on bows is awful compared to just firing them more, provides nothing else",F,,
 ,Abeyant Leap,20,T,,,,,,,,,
 ,ACD/0 Feedback Fence,1,T,,,,,,,,,
 ,Actium War Rig,1,T,,,,,,,,,
