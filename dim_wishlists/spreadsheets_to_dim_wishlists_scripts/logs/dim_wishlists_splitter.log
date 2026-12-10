@@ -3979,3 +3979,25 @@
   2026-12-09 22:57:47,281 [INFO] -> ================================================================================
   2026-12-09 22:57:47,281 [INFO] -> Wishlist Splitter complete.
   2026-12-09 22:57:47,281 [INFO] -> ================================================================================
+2026-12-10 12:14:03,185 [INFO] -> ================================================================================
+2026-12-10 12:14:03,185 [INFO] -> 🚀 Starting Wishlist Splitter...
+2026-12-10 12:14:03,185 [INFO] -> ================================================================================
+  2026-12-10 12:14:03,186 [INFO] -> 🔍 Selective mode active: processing sources with wishlist_split_required=True
+  2026-12-10 12:14:03,199 [INFO] ->   ⏭️  Skipping aegis_boss-damage (no changes and all outputs exist)
+  2026-12-10 12:14:03,199 [INFO] ->   ⏭️  Skipping aegis_speedrunner (no changes and all outputs exist)
+  2026-12-10 12:14:03,200 [INFO] -> Processing source: aegis_endgame
+    2026-12-10 12:14:03,200 [INFO] ->   Wishlist: dim_wishlists/aegis_endgame_spreadsheet_dim_wishlist.txt
+    2026-12-10 12:14:03,200 [INFO] ->   Scraped:  spreadsheets_scraped_data/aegis_endgame_spreadsheet_data_scraped.json
+    2026-12-10 12:14:03,215 [INFO] ->   Parsed 949 weapon blocks
+    2026-12-10 12:14:04,163 [INFO] -> Wrote 329 blocks to dim_wishlists/splitted_dim_wishlists/aegis_endgame_spreadsheet_dim_wishlist_tier_s-a.txt
+    2026-12-10 12:14:05,105 [INFO] -> Wrote 508 blocks to dim_wishlists/splitted_dim_wishlists/aegis_endgame_spreadsheet_dim_wishlist_tier_s-b.txt
+    2026-12-10 12:14:06,113 [INFO] -> Wrote 326 blocks to dim_wishlists/splitted_dim_wishlists/aegis_endgame_spreadsheet_dim_wishlist_tier_s-a_no_exotic_tabs.txt
+    2026-12-10 12:14:07,059 [INFO] -> Wrote 498 blocks to dim_wishlists/splitted_dim_wishlists/aegis_endgame_spreadsheet_dim_wishlist_tier_s-b_no_exotic_tabs.txt
+    2026-12-10 12:14:07,061 [INFO] -> Wrote 8 blocks to dim_wishlists/splitted_dim_wishlists/aegis_endgame_spreadsheet_dim_wishlist_tier_s-a_exotic_weapons.txt
+    2026-12-10 12:14:07,062 [INFO] -> Wrote 141 blocks to dim_wishlists/splitted_dim_wishlists/aegis_endgame_spreadsheet_dim_wishlist_exotic_weapons.txt
+  2026-12-10 12:14:07,062 [WARNING] ->   Output 'aegis_endgame_exotic_armors' produced 0 blocks — no file written
+  2026-12-10 12:14:07,062 [INFO] ->   ✅ Cleared wishlist_split_required for 'aegis_endgame'
+  2026-12-10 12:14:07,063 [INFO] -> State synchronized. Splitter flags committed to 'local_version_state.json'
+  2026-12-10 12:14:07,063 [INFO] -> ================================================================================
+  2026-12-10 12:14:07,063 [INFO] -> Wishlist Splitter complete.
+  2026-12-10 12:14:07,063 [INFO] -> ================================================================================

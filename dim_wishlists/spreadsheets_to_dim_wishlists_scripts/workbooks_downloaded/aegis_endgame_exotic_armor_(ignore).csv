@@ -21,7 +21,7 @@ melee refund on ignition kill",✖,▲,✖,✖,"decently refreshable add clear l
 subclass-matched pickup on marked kill",!,✖,✖,!,"non-refreshable nature makes surges borderline annoying, provides too little offensively to be useful for roam",C,,
 ,Fortune's Favor,28,H,"6.6 Void Overshield HP/s on kill or no damage for 4.5s at full health until interrupted
 25-30 stability/handling, -5%-15% accuracy cone, 15-20% damage with any overshield
-50 mobility and 2m slide distance for 5s on overshield break if enemy killed during overshield",✔,▲,✔,!,"BiS for weapon damage, highly beneficial for weapon roam, excellent defensive uptime, stat bonuses nice too",S,,
+50 mobility and 2m slide for 5s on overshield break if enemy killed during overshield",✔,▲,✔,!,"BiS for weapon damage, highly beneficial for weapon roam, excellent defensive uptime, stat bonuses nice too",S,,
 ,Fr0st-EE5,1,H,"2x grenade/melee/class regen while sprinting
 Frost Armor stack every 3s of sprinting after sprinting for 1.5s
 x3 stasis surge during Frost Armor",✖,!,✖,▲,"basically just used for ability regen in optimized content after draining energy, otherwise not really relevant",C,,
@@ -65,7 +65,7 @@ allied Resist x4 and health regen start during Void Invisibility
 1.67/2.33/3x throwing knife damage for 5s on throwing knife kill (refreshes on gambler's dodge)",✖,!,✖,✖,"basically higher uptime Athrys's, still almost explicitly single target, no other utility",C,,
 ,Orpheus Rig,1,H,"10% to all abilities and up to 50% super refund (8 enemies) for each tethered enemy using Deadfall Tether
 4s super duration and extra volley using Moebius Quiver",✔,✖,✖,▲,"most consistent exotic option for Moebius Quiver damage strategies, looping super in modern sandbox is very easy too",B,,
-,Radiant Dance Machines,15,H,"20 AE to primary weapons and lots of PvP stats buffs if hip-firing primaries
+,Radiant Dance Machines,15,H,"20 AE to primary weapons and lots of PvP stat buffs if hipfiring primaries
 34-100% class on primary kill, up to 2 extra class charges on 3 minors or 1 elite+ kill withinn 6s",✖,!,▲,▲,basically permanent dodge uptime if using a primary,A,,
 ,Raiden Flux,1,H,up to 174% damage and 60% slower passive drain for Arc Staff,!,✖,✖,✖,"solid buffs to a completely outclassed super, no neutral benefits",D,,
 ,Raiju's Harness,10,H,"650 damage ?m jolting lightning and Amplified to allies within ?m on Gathering Storm cast
@@ -107,86 +107,193 @@ Burning Souls stack for 10s (3 stacks) after 3 minor or 1 elite kills within 3s,
 ,Young Ahamkara's Spine,1,H,"Fastball mod
 14% tripmine explosion damage, radius increased to 14m, 30s duration, 70 HP
 30% tripmine grenade on grenade/melee hits (0.3s ICD), 10% on Crackshot hits",✖,!,✖,✖,"high uptime but damage isn't that impressive, isn't lethal enough to offset lack of defensive benefits",C,,
-,Abeyant Leap,20,T,,,,,,,,,
-,ACD/0 Feedback Fence,1,T,,,,,,,,,
-,Actium War Rig,1,T,,,,,,,,,
-,Aeon Safe,2,T,,,,,,,,,
-,An Insurmountable Skullfort,1,T,,,,,,,,,
-,Antaeus Wards,4,T,,,,,,,,,
-,Arbor Warden,21,T,,,,,,,,,
-,Armamentarium,3,T,,,,,,,,,
-,Ashen Wake,3,T,,,,,,,,,
-,Blastwave Striders,25,T,,,,,,,,,
-,Cadmus Ridge Lancecap,20,T,,,,,,,,,
-,Citan's Ramparts,10,T,,,,,,,,,
-,Crest of Alpha Lupi,1,T,,,,,,,,,
-,Cuirass of the Falling Star,13,T,,,,,,,,,
-,Doom Fang Pauldron,1,T,,,,,,,,,
-,Dunemarchers,1,T,,,,,,,,,
-,Eternal Warrior,3,T,,,,,,,,,
-,Hallowfire Heart,1,T,,,,,,,,,
-,Hazardous Propulsion,24,T,,,,,,,,,
-,Heart of Inmost Light,4,T,,,,,,,,,
-,Helm of Saint-14,2,T,,,,,,,,,
-,Hoarfrost-Z,16,T,,,,,,,,,
-,Icefall Mantle,12,T,,,,,,,,,
-,Khepri's Horn,2,T,,,,,,,,,
-,Lion Rampant,1,T,,,,,,,,,
-,Loreley Splendor Helm,16,T,,,,,,,,,
-,Mask of the Quiet One,1,T,,,,,,,,,
-,Melas Panoplia,27,T,,,,,,,,,
-,Mk. 44 Stand Asides,2,T,,,,,,,,,
-,No Backup Plans,15,T,,,,,,,,,
-,One-Eyed Mask,4,T,,,,,,,,,
-,Peacekeepers,1,T,,,,,,,,,
-,Peregrine Greaves,7,T,,,,,,,,,
-,Phoenix Cradle,8,T,,,,,,,,,
-,Point-Contact Cannon Brace,18,T,,,,,,,,,
-,Praxic Vestment,28,T,,,,,,,,,
-,Precious Scars,12,T,,,,,,,,,
-,Pyrogale Gauntlets,22,T,,,,,,,,,
-,Second Chance,17,T,,,,,,,,,
-,Severance Enclosure,9,T,,,,,,,,,
-,Stoicism,24,T,,,,,,,,,
-,Stronghold,6,T,,,,,,,,,
-,Synthoceps,1,T,,,,,,,,,
-,The Path of Burning Steps,14,T,,,,,,,,,
-,Ursa Furiosa,4,T,,,,,,,,,
-,Wishful Ignorance,24,T,,,,,,,,,
-,Wormgod Caress,3,T,,,,,,,,,
-,Aeon Soul,2,W,,,,,,,,,
-,Apotheosis Veil,3,W,,,,,,,,,
-,Astrocyte Verse,7,W,,,,,,,,,
-,Ballidorse Wrathweavers,20,W,,,,,,,,,
-,Boots of the Assembler,14,W,,,,,,,,,
-,Briarbinds,22,W,,,,,,,,,
-,Cenotaph Mask,21,W,,,,,,,,,
-,Chromatic Fire,4,W,,,,,,,,,
-,Claws of Ahamkara,3,W,,,,,,,,,
-,Contraverse Hold,4,W,,,,,,,,,
-,Crown of Tempests,1,W,,,,,,,,,
-,Dawn Chorus,12,W,,,,,,,,,
-,Deimosuffusion,28,W,,,,,,,,,
-,Eunoia,27,W,,,,,,,,,
-,Eye of Another World,1,W,,,,,,,,,
-,Fallen Sunstar,18,W,,,,,,,,,
-,Felwinter's Helm,10,W,,,,,,,,,
-,Geomag Stabilizers,4,W,,,,,,,,,
-,Getaway Artist,6,W,,,,,,,,,
-,Karnstein Armlets,1,W,,,,,,,,,
-,Lunafaction Boots,1,W,,,,,,,,,
-,Mantle of Battle Harmony,13,W,,,,,,,,,
-,Mataiodoxía,24,W,,,,,,,,,
-,Necrotic Grip,12,W,,,,,,,,,
-,Nezarec's Sin,1,W,,,,,,,,,
-,Nothing Manacles,15,W,,,,,,,,,
-,Ophidian Aspect,2,W,,,,,,,,,
-,Osmiomancy Gloves,16,W,,,,,,,,,
-,Phoenix Protocol,4,W,,,,,,,,,
-,Promethium Spur,9,W,,,,,,,,,
-,Rain of Fire,17,W,,,,,,,,,
-,Rime-coat Raiment,25,W,,,,,,,,,
-,Sanguine Alchemy,3,W,,,,,,,,,
+,Abeyant Leap,20,T,"3s lash suspend (2s on minibosses), Woven Mail for 10s on suspend
++2 lashes from barricade, more aggressive tracking, 5m range
+?m suspending knot from thruster",✖,,,,,,,
+,ACD/0 Feedback Fence,1,T,"Armor Charge from melee hit
+8m 90-245 damage jolting arc retaliation burst on receiving melee damage
+23.3-80% melee DR based on Armor Charge (up to 6)",✖,,,,,,,
+,Actium War Rig,1,T,"30 AE and 10% mag refill every 1.3s for readied autos/LMGs
+1.5-15% damage, 5-50 stability, 5-50 ammo gen for autos/LMGs (up to 10 stacks on kill, stacks last 7-2.5s)",!,,,,,,,
+,Aeon Safe,2,T,"Force: allied 20% mark on majors + stat buff + allied non-sect grenade/melee fill over 3s on crits
+Insight: 3.75% orb on 2 crit kills, allied special/power ammo + non-sect ?% super on elite/miniboss+ finisher (3s ICD)
+Vigor: 40% DR for 10/15s + 100%/25% class on ally revive/death, 25% DR + 15% class (non-sect) for critical allies within 10m",✖,✖,!,▲,,,,
+,An Insurmountable Skullfort,1,T,"melee refund and health regen on powered arc melee kill
+50% melee refund on powered melee hit (15% on non-glaive Knockout melee, 5% on basic/glaive melee)",✖,,,,,,,
+,Antaeus Wards,4,T,reflecting frontal shield for 0.6s on slide after sprinting for 1.5s with full class (2% class drained per 1 damage reflected),✖,,,,,,,
+,Arbor Warden,21,T,"1.45x class regen
+replaces grenade with throwable 5m disorienting barricade on class usage (spawns 3 in a circle after 3 orb pickups)",✖,,,,,,,
+,Armamentarium,3,T,"extra grenade ability charge, mag refill on grenade usage
+extra Firepower mod
+10% grenade on weapon kill",▲,,,,,,,
+,Ashen Wake,3,T,"Fastball, fusion grenades detonate on impact and are Unstoppable
+25-100% grenade on fusion grenade kills (rank-based)",✖,,,,,,,
+,Blastwave Striders,25,T,"75% self-explosive DR, 10-25% energy on kills (rank-based, Alethonym vestiges give 10%)
+propels user 25m backwards and gives x5 Frost Armor on using stasis melee or taking explosive self-damage at full charge
+8 tracking freezing 623 damage 7m shrapnel wave released, 3s ICD",✖,,,,,,,
+,Cadmus Ridge Lancecap,20,T,"stasis crystal on Diamond Lance impact (3 crystals if on non-minor)
+1.45-5.8x lance damage (scales up to 7 Frost Armor stacks)
+lance spawn after 3 crits within 3s behind rally barricade or 2 stasis weapon kills or 9 stasis crits or 20 stasis bodies (7s ICD)",✖,,,,,,,
+,Citan's Ramparts,10,T,allows players to shoot through towering barricade,✖,,,,,,,
+,Crest of Alpha Lupi,1,T,"160 HP + 110 shields to LoS allies within 12m on class usage (60 HP if thruster)
+3% class (1s ICD) on healing allies, 9% on heal pulses, extra orb from supers
+30 HP 12m healing pulse on hit counter (1.5s ICD on hits, 5s ICD on pulse healing)",✖,,,,,,,
+,Cuirass of the Falling Star,13,T,"55% more Thundercrash damage, Resist x4 for 5s after impact
+2% more super on Amplified melee kill",✔,,,,,,,
+,Doom Fang Pauldron,1,T,"up to x4 void surge for 11s (stacks on void kills, 3 kill counter with 50% chance of doubled progress), refreshable
+15% super and x4 void surge for 11s on powered void melee kill (3s ICD)
+10% super refund on super shield throw hits, 100% shield throw on super light attack kills",✖,,,,,,,
+,Dunemarchers,1,T,"0.5m sprint, 2m slide
+220 damage chaining melee after 1.5s sprint, x2 Bolt Charge per chained target",✖,,,,,,,
+,Eternal Warrior,3,T,"up to x4 arc surge for 11s (stacks on arc kills, 3 kill counter with 50% chance of doubled progress), refreshable
+75 HP overshield that regenerates over 7s after 5s of no damage on Fists of Havoc cast
+13-3.25% super refund on Fists of Havoc kills, then x4 arc surge for 3s on end",✖,,,,,,,
+,Hallowfire Heart,1,T,"20 AE, 3.5x grenade/class regen, and x2 Cure + 1-2 stacks (up to 10) on ability kills if solar super charged
+ignition on grenade/Shieldburst barricade kills and 1.065-2.5x super damage with stacks
+stacks freeze on super cast, refund 10-50% of super on end",▲,,,,,,,
+,Hazardous Propulsion,24,T,"stack gained (up to 6) on crit kill, 4 regular kills, or filling crit counter
+540 kinetic damage homing missile (one per stack) array fired on class usage
+1.1-1.35x rocket/micro-missile damage (scales with stacks)",!,,,,,,,
+,Heart of Inmost Light,4,T,"up to 2 stacks gained when abilities used, empowering other two abilities
+5x/9x grenade/melee regen, 1.25/1.5x class regen, 1.2x/1.35x grenade damage, 1.25x/1.5x melee damage with stacks
+stacks removed on super cast",!,,,,,,,
+,Helm of Saint-14,2,T,"Weapons of Light persists for 15s upon leaving Ward of Dawn
+~600 damage (1 stack) or kills (1-3 stacks) suppresses for 5s for 7m around target
+Ward of Dawn core can be picked up and stacks are consumed to extend up to 20s, then 10s",✖,,,,,,,
+,Hoarfrost-Z,16,T,"barricades have CD overridden by towering and replaced by wall of 5 crystals with small one in the middle
+2 crystals in V formation in front of user on thruster usage",✖,,,,,,,
+,Icefall Mantle,12,T,"10 HP on Frost Armor stack gain, Frost Armor stack on 2 stasis kills within 3s
+barricade replaced with 70s CD 80% DR cast animation max Frost Armor ability that instantly freezes enemies within 8m",✖,,,,,,,
+,Khepri's Horn,2,T,"15% class on solar kill (1?s ICD)
+triple 18.5m 180 damage 60-90 scorch sunspot-spawning solar waves released on barricade placement with solar super
+solar effects from Khepri's deal 0.33x damage
+",✖,,,,,,,
+,Lion Rampant,1,T,"50 AE and hipfire + ADS capability during lift, all lifts extended to 4s duration
+lots of PvP stat buffs if hipfiring primaries",✖,,,,,,,
+,Loreley Splendor Helm,16,T,Sol Invictus sunspot under user on critical with class charged or on class usage,✖,,,,,,,
+,Mask of the Quiet One,1,T,"5% grenade/melee/class on damage taken (0.5s ICD)
+Devour for 5-7.5s on 3 kills within 5s of each or kill at critical health",✖,,,,,,,
+,Melas Panoplia,27,T,"enables hammer recall for 12s on hammer usage after picking up firesprite or 3 solar kills within 3s
+""perfect"" recall triggers 290 damage ~5m explosion and extends buff by 3s, up to 12s",✖,,,,,,,
+,Mk. 44 Stand Asides,2,T,"x1 Bolt Charge every 1.6s during Juggernaut, 0.9x handling duration for 2.2s on deactivation
+Speed Booster trail for allies",✖,,,,,,,
+,No Backup Plans,15,T,"30 reload and AE for shotguns, health regen start on 1-2 shotgun/melee kills
+1.35x shotgun damage and +30% melee damage with any defensive elemental buff
+5s buff extension and 22.5 Void Overshield HP (if active) on shotgun/melee kill
+",✖,,,,,,,
+,One-Eyed Mask,4,T,"enemy highlight for 8s on received damage, 50 HP and 95 HP overshield for 6s on marked enemy kill (8s ICD)",✖,,,,,,,
+,Peacekeepers,1,T,"stowed SMGs refilled every 1s, 50 handling, 0.55x ready duration, 40 AE, other QoL PvP buffs to readied SMGs
+1.05-2x SMG damage (stacked on hits, up to 20) for 1s, refreshable",✖,,,,,,,
+,Peregrine Greaves,7,T,"20 AE, 3.5x shoulder charge impact damage after being airborne for 0.5s after 2s sprint
+champions/tormentors/minibosses take 6.5x instead and fully refund melee on hit (no frozen stacking)",✖,,,,,,,
+,Phoenix Cradle,8,T,"Sol Invictus can be shared with allies via sunspots, now lasts 10s
+solar buffs on allies have 75% chance to progress counter, every 4 points spawns sunspot under user",✖,,,,,,,
+,Point-Contact Cannon Brace,18,T,"up to 50% melee refund on thunderclap/lightning kills, 10-77% additional refund on thunderclap usage (FPS-based)
+181 damage jolting 15m lightning strikes on thunderclap usage, scales up to 3085 total damage",✖,,,,,,,
+,Praxic Vestment,28,T,"fuel gained from: passive (3.5%/s), weapon kills (20%), arc powered melee kills (50%)
+168 damage 6m exhausting burst and 30-50m air move over 1.5-3s on fuel expenditure
+1509 damage melee-coded ?m blinding burst and 40 Melee for 7s on collision",✖,,,,,,,
+,Precious Scars,12,T,"15m 100 HP overshield that regenerates (if preserved) over 1s after 2s of no damage for 10s on ally/user revive
+Restoration for 3-4.5s to allies within 15m on super-matched weapon kill (4s ICD)",✖,,,,,,,
+,Pyrogale Gauntlets,22,T,"single slam Burning Maul that deals 7.5x damage and releases 20-60 scorch waves + scorching cyclones
+Consecration second slam now creates cyclone that applies 3-5 scorch every 0.56s",!,,,,,,,
+,Second Chance,17,T,"extra shield throw charge, super shield throw weakens for 10s
+shield throw has Barrier and refunds on stun, creates void breaches on kill while bypassing global CD
+11.25% shield throw on void breach pickup",✖,,,,,,,
+,Severance Enclosure,9,T,"439-717 kinetic damage 13-20m disorienting/concussing on powered melee kill/finisher (+1 tier if finisher, 1s ICD)
+powered melee explosions can chain to deal 242 damage over 8m",✖,,,,,,,
+,Stoicism,24,T,"ability uptime (HoIL), super amp (SES), melee buffing (Syntho), invisibility (Assassin), Unbreakable (Bear), melee splash (Severance), 30s x4 surge (Eternal), double Unbreakable charge (Armamentarium), Restoration without Purpose (Scars)",▲,,,,,,,
+,Stronghold,6,T,"swords have infinite guard and 100 guard resistance
+50% DR and +1m/s forward move speed while blocking, hits give 2 stacks (up to 100) if not under Restoration
+4-16s (24 with Solace) of Restoration x2 on sword attack with stacks (stacks disappear after 10s of no block)",✖,,,,,,,
+,Synthoceps,1,T,"1.5x super damage, +165% melee damage, 35 handling, 0.8x handling duration, 35 reload if within 15m of 3 enemies (5s linger)",!,,,,,,,
+,The Path of Burning Steps,14,T,"1.06-1.124x solar weapon damage and 1.15-1.249x ignition damage based on Roaring Flames stacks
+slow stacks and slow/freeze/suspend duration halved
+freeze or suspend breakout triggers 9m 105 damage solar blast",✖,,,,,,,
+,Ursa Furiosa,4,T,"+1m/s forward move speed while blocking with Unbreakable/Sentinel Shield, 2s linger
+refunds up to 50% super based on guarded damage during Sentinel Shield
+Unbreakable refunds up to 50% grenade based on Unbreakable blocking",✖,,,,,,,
+,Wishful Ignorance,24,T,"extra Frenzied Blade charge
+stack for 2.4s (up to 3, 0.3s ICD) on Frenzied Blade/Flechette Storm hit, 1.24-2.2x damage
+5% Frenzied Blade on Banner of War pulse per ally within 10m (counts user)",✖,,,,,,,
+,Wormgod Caress,3,T,"stack for 10-3s (up to 5) on melee/glaive melee/finisher kill, 2s buffer before decaying
++80-400% melee damage and 1.2-1.35x weapon damage (based on stacks, weapon starts at x2)",!,,,,,,,
+,Aeon Soul,2,W,"Force: allied 20% mark on majors + stat buff + allied non-sect grenade/melee fill over 3s on crits
+Insight: 3.75% orb on 2 crit kills, allied special/power ammo + non-sect ?% super on elite/miniboss+ finisher (3s ICD)
+Vigor: 40% DR for 10/15s + 100%/25% class on ally revive/death, 25% DR + 15% class (non-sect) for critical allies within 10m",✖,✖,!,▲,,,,
+,Apotheosis Veil,3,W,"600 HP and full ability refund for allies within 15m on super cast
+66% grenade/melee per second for 8s on super end",!,,,,,,,
+,Astrocyte Verse,7,W,"30 AE, 1.25x blink distance, 20% lower blink cooldown, 30% lower time between blinks, no super energy used on dark blink
+horizontal dark blink air move every 6s that releases Nova Warp super-scaled seekers
+10m volatile burst, volatile rounds for 9s, and 100 handling + 0.9x ready duration for 2s on either blink
+",✖,,,,,,,
+,Ballidorse Wrathweavers,20,W,"2.5x Winter's Wrath shatter damage, max Frost Armor stacks on end
+x4 stasis surge for 15s and max Frost Armor stacks to allies within 15m of Winter's Wrath wave (0.75% super refund per hit)
+x2 stasis suurge for 11s and max Frost Armor to allies within 8.5m on Frostpulse (1.25% super per hit)",✖,,,,,,,
+,Boots of the Assembler,14,W,"~1 seeker per ally every 8s while standing in rift/well, tracks allies within 40m
+70 HP + 60 shield + health regen start if healing rift, 1.35x damage + 100 Class for 5s if empowering rift (both for well)
+40-20% class when ally buffed with seeker, seekers give Noble Rounds to Lumina",!,,,,,,,
+,Briarbinds,22,W,"1.55x void soul duration, scale up to 1.3x damage over 10s, and can be retrieved and redeployed within 25s
+1.25-2x void soul damage and 1.125-1.5x void soul DR on void soul kills",✖,,,,,,,
+,Cenotaph Mask,21,W,"4% mag refill for traces every 0.7s
+traces mark miniboss+ targets for 10s after 5 hits within ?s (refreshable)
+10% scav-affected reserve brick created on ally marked kill (heavy for allies, special for user)",!,,,,,,,
+,Chromatic Fire,4,W,"super-debuffed 252 damage 4-8m (based on stacks) explosion and stack (up to 2, 11s layered) on kinetic weapon kill",,,,,,,,
+,Claws of Ahamkara,3,W,"extra melee ability charge
+extra Heavy Handed mod",,,,,,,,
+,Contraverse Hold,4,W,"weaken for 6s and 20% DR on grenade overcharge
+27-51x (based on type) grenade regen for 1.75s on overcharged void grenade damage (4s ICD, removed on grenade usage)",,,,,,,,
+,Crown of Tempests,1,W,"stack gained for 10s (up to 3, very short ICD) on arc ability or jolt kill with arc ability equipped
+2.67-6.01x grenade/melee/super regen, 21.67-65% reduced Stormtrance passive drain based on stacks
+storm grenade on Ionic Sentry placement",,,,,,,,
+,Dawn Chorus,12,W,"ignitions on Daybreak hit
+5% melee on scorch tick
+2x ignition damage, 40% melee on ignition damage (Solar Fulmination counts)",,,,,,,,
+,Deimosuffusion,28,W,"6.5m suspend radius on rift cast with strand super equipped
+15 HP on suspended kill, kinetic DoT every 0.467s to suspended enemies, 5 HP on DoT tick (2.125x DoT if rift suspend)",,,,,,,,
+,Eunoia,27,W,Hellion projectiles release four 5 scorch 18 damage tracking shrapnel after 1s and deal 1.2x damage after 17m travel,,,,,,,,
+,Eye of Another World,1,W,"1.5x grenade/melee/class regen, 15 AE
+highlights enemies under 50% HP",,,,,,,,
+,Fallen Sunstar,18,W,ionic traces move 66% faster and give 25% grenade/melee and 30% class (10% grenade/melee/class to allies within 20m),,,,,,,,
+,Felwinter's Helm,10,W,"weaken for 6s on powered melee damage (excludes grapple/SoF)
+15-25m 30% weaken for 10-20s and disorienting burst on powered melee kill/finisher (+5m/+5s except highest tier if finisher)",,,,,,,,
+,Geomag Stabilizers,4,W,"x1 Bolt Charge every 0.33s while sprinting after 1.5s sprint with at least x5 Bolt Charge
++4% Chaos Reach super on ionic trace pickup
+7% super refund on Chaos Reach hit (0.75s ICD)",,,,,,,,
+,Getaway Artist,6,W,"5% grenade on arc soul hit (once per burst, doesn't work with Devour)
+holding grenade spawns 20s arc soul and gives Amplified, aspect rifts fully refresh duration",,,,,,,,
+,Karnstein Armlets,1,W,x3 Cure and Restoration x1 for 8-12s on melee kill (Restoration x2 if finisher),,,,,,,,
+,Lunafaction Boots,1,W,"100 reload and 0.9x reload duration to allies in rifts/wells cast by user
+2x damage falloff distance for empowering rift/well
+lots of PvP stat buffs if hipfiring primaries",,,,,,,,
+,Mantle of Battle Harmony,13,W,"+2.25-4.5% super on super-matched weapon kill or 5 damage instances (1s ICD) within 3s (?s ICD)
+x4 super surge for 11s if super charged if requirement met (sometimes doesn't work on solar)
+x4 all surges for 10s and 180 super-matched damage 6m explosion (1s ICD) on damage for 15s on super end
+",,,,,,,,
+,Mataiodoxía,24,W,"Arcane Needle has barrier and marks enemies for 10s, 269 strand melee damage 6m suspending burst on marked kill
+15-100% melee refund on needle/suspended kill, 538 strand melee damage 10m suspending burst on 3 melees landed
+5040 strand super damage 10m suspending burst on 5 Needlestorm hits on one enemy",,,,,,,,
+,Necrotic Grip,12,W,"30 AE for Weapons of Sorrow
+melee hits apply kinetic DoT that does up to 1366 damage, spreading it over 7m on death",,,,,,,,
+,Nezarec's Sin,1,W,"void kills give 4x grenade/melee regen + 3x class/super regen for 2.5s (1.5/2.5s extensions up to 20s)
+Soul Siphon applies suppression for 10s",,,,,,,,
+,Nothing Manacles,15,W,"extra scatter grenade charge
+applies Chaos Accelerant effect, scatter kills spawn 3 submunitions",,,,,,,,
+,Ophidian Aspect,2,W,"35 handling, 35 reload, 10 AE",,,,,,,,
+,Osmiomancy Gloves,16,W,"extra coldsnap grenade charge
+coldsnaps get stronger tracking, 17.5% distance/speed, and 10-50% grenade on damage (rank-based)",,,,,,,,
+,Phoenix Protocol,4,W,up to 50% super refund from kills in user's well (maxes at 9),,,,,,,,
+,Promethium Spur,9,W,"18-100% class on weapon kill (rank-based)
+weapon kills in rift: Radiant for 6.5s to allies within 15m (healing), Cure x1 to allies within 15m (empowering)
+Daybreak kills and kills in well give Radiant and Cure x2 to allies within 10m",,,,,,,,
+,Rain of Fire,17,W,"30 AE for fusions/LFRs
+Radiant for 7.5-11.25s on fusion/LFR kills
+air moves refill all weapons",,,,,,,,
+,Rime-coat Raiment,25,W,"Bleak Watcher range increased to 50m, 6m stasis storm with 4 respawning super damage crystals on deployment
+50 damage 50 slow missiles (up to 5, one per second in storm) that are deployed on shooting and linger for 2s outside storm",,,,,,,,
+,Sanguine Alchemy,3,W,"x4 super-matched surge and 5s mark on enemies damaged while in rift/well
+1.1x damage to marked enemies, all effects disabled for 10s if swapped to
+kills in rift effectively extend timer by 5s initially, then 3s extensions up to 15s",,,,,,,,
 ,Secant Filaments,16,W,,,,,,,,,
 ,Skull of Dire Ahamkara,1,W,,,,,,,,,
 ,Solipsism,24,W,,,,,,,,,
