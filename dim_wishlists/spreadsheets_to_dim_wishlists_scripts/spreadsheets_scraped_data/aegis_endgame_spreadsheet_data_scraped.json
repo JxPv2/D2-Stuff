@@ -6,7 +6,7 @@
       "patch": "Pantheon 2.0"
     },
     "link": "https://docs.google.com/spreadsheets/d/1JM-0SlxVDAi-C6rGVlLxa-J1WGewEeL8Qvq4htWZHhY",
-    "scrape_date": "2026-12-10 12:14:02"
+    "scrape_date": "2026-12-11 07:52:28"
   },
   "workbooks": {
     "Shopping List": {
@@ -121,8 +121,8 @@
           }
         }
       },
-      "Celestial Nighthawk": {
-        "weapon_name": "Celestial Nighthawk",
+      "Shards of Galanor": {
+        "weapon_name": "Shards of Galanor",
         "version": "",
         "perks": {
           "column1": [],
@@ -145,7 +145,7 @@
           "source": "Rahool",
           "notes": "",
           "description": "",
-          "alternatives": "Fortune's Favor, Shards of Galanor, Speedloader Slacks",
+          "alternatives": "Fortune's Favor, Celestial Nighthawk, Speedloader Slacks",
           "analysis": {
             "roam": "",
             "dps": "",
