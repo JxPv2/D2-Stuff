@@ -2252,3 +2252,50 @@
     2026-12-12 00:59:25,025 [INFO] -> Parsing nested ledger tab: 'Other'
     2026-12-12 00:59:25,036 [INFO] -> Parsing nested ledger tab: 'Exotic Weapons'
     2026-12-12 00:59:25,052 [INFO] -> Parsing nested ledger tab: 'Exotic Armor (ignore)'
+2026-12-12 23:31:42,362 [INFO] -> ================================================================================
+2026-12-12 23:31:42,362 [INFO] -> 🚀 Launching Isolated DIM Wishlist Text Generation Pipeline...
+2026-12-12 23:31:42,362 [INFO] -> ================================================================================
+  2026-12-12 23:31:42,397 [INFO] -> Processing 'aegis_endgame_spreadsheet_data_scraped.json' (Reason: wishlist_update_required is set to true)...
+    2026-12-12 23:31:42,402 [INFO] -> Parsing nested ledger tab: 'Shopping List'
+      2026-12-12 23:31:42,409 [WARNING] -> FINAL RESULT: Item 'Crystocrene' yielded 0 lines.
+      2026-12-12 23:31:42,409 [WARNING] ->   Reason: Item not found in manifest (cleaned name: 'crystocrene')
+      2026-12-12 23:31:42,409 [WARNING] -> FINAL RESULT: Item 'Atheon's Memory' yielded 0 lines.
+      2026-12-12 23:31:42,409 [WARNING] ->   Reason: Item not found in manifest (cleaned name: 'atheon's memory')
+      2026-12-12 23:31:42,409 [WARNING] -> FINAL RESULT: Item 'Promised' yielded 0 lines.
+      2026-12-12 23:31:42,409 [WARNING] ->   Reason: Item not found in manifest (cleaned name: 'promised')
+      2026-12-12 23:31:42,409 [WARNING] -> PERK MISSING: 'Powerhouse + class' on 'Shards of Galanor'
+      2026-12-12 23:31:42,410 [WARNING] -> FINAL RESULT: Item 'Yearning Echo' yielded 0 lines.
+      2026-12-12 23:31:42,410 [WARNING] ->   Reason: Item not found in manifest (cleaned name: 'yearning echo')
+      2026-12-12 23:31:42,411 [WARNING] -> FINAL RESULT: Item 'Exodus Down' yielded 0 lines.
+      2026-12-12 23:31:42,411 [WARNING] ->   Reason: Item not found in manifest (cleaned name: 'exodus down')
+      2026-12-12 23:31:42,411 [WARNING] -> PERK MISSING: 'Specialist/Gunner/Skirmisher/Powerhouse' on 'Relativism'
+      2026-12-12 23:31:42,411 [WARNING] -> PERK MISSING: 'Skirmisher/Paragon + super' on 'Wormgod Caress'
+      2026-12-12 23:31:42,411 [WARNING] -> PERK MISSING: 'Gunner + super' on 'Verity's Brow'
+      2026-12-12 23:31:42,411 [WARNING] -> PERK MISSING: 'Powerhouse + class' on 'Sanguine Alchemy'
+      2026-12-12 23:31:42,414 [WARNING] -> FINAL RESULT: Item 'Nezarec's Nightmare' yielded 0 lines.
+      2026-12-12 23:31:42,414 [WARNING] ->   Reason: Item not found in manifest (cleaned name: 'nezarec's nightmare')
+      2026-12-12 23:31:42,414 [WARNING] -> FINAL RESULT: Item 'Legacy's Oath' yielded 0 lines.
+      2026-12-12 23:31:42,414 [WARNING] ->   Reason: Item not found in manifest (cleaned name: 'legacy's oath')
+      2026-12-12 23:31:42,414 [WARNING] -> PERK MISSING: 'Powerhouse + class' on 'Cuirass of the Falling Star'
+    2026-12-12 23:31:42,421 [INFO] -> Parsing nested ledger tab: 'Autos'
+    2026-12-12 23:31:42,455 [INFO] -> Parsing nested ledger tab: 'Bows'
+    2026-12-12 23:31:42,469 [INFO] -> Parsing nested ledger tab: 'HCs'
+    2026-12-12 23:31:42,488 [INFO] -> Parsing nested ledger tab: 'Pulses'
+    2026-12-12 23:31:42,518 [INFO] -> Parsing nested ledger tab: 'Scouts'
+    2026-12-12 23:31:42,538 [INFO] -> Parsing nested ledger tab: 'Sidearms'
+    2026-12-12 23:31:42,557 [INFO] -> Parsing nested ledger tab: 'SMGs'
+    2026-12-12 23:31:42,580 [INFO] -> Parsing nested ledger tab: 'BGLs'
+    2026-12-12 23:31:42,598 [INFO] -> Parsing nested ledger tab: 'Fusions'
+    2026-12-12 23:31:42,613 [INFO] -> Parsing nested ledger tab: 'Glaives'
+    2026-12-12 23:31:42,624 [INFO] -> Parsing nested ledger tab: 'Shotguns'
+    2026-12-12 23:31:42,640 [INFO] -> Parsing nested ledger tab: 'Snipers'
+    2026-12-12 23:31:42,654 [INFO] -> Parsing nested ledger tab: 'Rocket Sidearms'
+    2026-12-12 23:31:42,663 [INFO] -> Parsing nested ledger tab: 'Traces'
+    2026-12-12 23:31:42,669 [INFO] -> Parsing nested ledger tab: 'HGLs'
+    2026-12-12 23:31:42,681 [INFO] -> Parsing nested ledger tab: 'LFRs'
+    2026-12-12 23:31:42,689 [INFO] -> Parsing nested ledger tab: 'LMGs'
+    2026-12-12 23:31:42,739 [INFO] -> Parsing nested ledger tab: 'Rockets'
+    2026-12-12 23:31:42,756 [INFO] -> Parsing nested ledger tab: 'Swords'
+    2026-12-12 23:31:42,779 [INFO] -> Parsing nested ledger tab: 'Other'
+    2026-12-12 23:31:42,787 [INFO] -> Parsing nested ledger tab: 'Exotic Weapons'
+    2026-12-12 23:31:42,798 [INFO] -> Parsing nested ledger tab: 'Exotic Armor (ignore)'
