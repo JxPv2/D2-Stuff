@@ -2299,3 +2299,6 @@
     2026-12-12 23:31:42,779 [INFO] -> Parsing nested ledger tab: 'Other'
     2026-12-12 23:31:42,787 [INFO] -> Parsing nested ledger tab: 'Exotic Weapons'
     2026-12-12 23:31:42,798 [INFO] -> Parsing nested ledger tab: 'Exotic Armor (ignore)'
+2026-12-13 10:56:51,378 [INFO] -> ================================================================================
+2026-12-13 10:56:51,378 [INFO] -> 🚀 Launching Isolated DIM Wishlist Text Generation Pipeline...
+2026-12-13 10:56:51,379 [INFO] -> ================================================================================
