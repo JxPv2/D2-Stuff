@@ -1316,3 +1316,7 @@
 2026-12-13 10:56:51,066 [INFO] -> 🚀 Initializing Destiny 2 Live Manifest Downloader...
 2026-12-13 10:56:51,066 [INFO] -> ================================================================================
   2026-12-13 10:56:51,066 [INFO] -> 🟩 Manifest state up to date. No fresh database download required. Exiting pipeline stage.
+2026-12-14 05:59:07,542 [INFO] -> ================================================================================
+2026-12-14 05:59:07,542 [INFO] -> 🚀 Initializing Destiny 2 Live Manifest Downloader...
+2026-12-14 05:59:07,542 [INFO] -> ================================================================================
+  2026-12-14 05:59:07,543 [INFO] -> 🟩 Manifest state up to date. No fresh database download required. Exiting pipeline stage.
