@@ -6,7 +6,7 @@
       "patch": "Pantheon 2.0"
     },
     "link": "https://docs.google.com/spreadsheets/d/1JM-0SlxVDAi-C6rGVlLxa-J1WGewEeL8Qvq4htWZHhY",
-    "scrape_date": "2026-12-12 23:31:42"
+    "scrape_date": "2026-12-16 18:32:40"
   },
   "workbooks": {
     "Shopping List": {
@@ -2952,55 +2952,6 @@
           }
         }
       },
-      "Positive Outlook": {
-        "weapon_name": "Positive Outlook",
-        "version": "",
-        "perks": {
-          "column1": [
-            "Fluted Barrel",
-            "Arrowhead Brake"
-          ],
-          "column2": [
-            "High-Caliber Rounds",
-            "Alloy Magazine"
-          ],
-          "perk1": [
-            "Repulsor Brace",
-            "Withering Gaze"
-          ],
-          "perk2": [
-            "Destabilizing Rounds",
-            "Mega Kill Clip"
-          ],
-          "origin_trait": [
-            "Accelerated Assault"
-          ]
-        },
-        "info": {
-          "rank": "",
-          "tier": "S",
-          "priority": "",
-          "role": "",
-          "purpose": "",
-          "tags": "",
-          "type": "",
-          "usage": "",
-          "source": "",
-          "notes": "one of the less favorable auto archetypes, but perk combos are solid and origin trait is pretty decent",
-          "description": "",
-          "alternatives": "",
-          "analysis": {
-            "roam": "",
-            "dps": "",
-            "day1": "",
-            "chall": "",
-            "speed": "",
-            "effect": "",
-            "flex": "",
-            "power": ""
-          }
-        }
-      },
       "Age-Old Bond": {
         "weapon_name": "Age-Old Bond",
         "version": "",
@@ -3145,6 +3096,55 @@
           }
         }
       },
+      "Positive Outlook": {
+        "weapon_name": "Positive Outlook",
+        "version": "",
+        "perks": {
+          "column1": [
+            "Fluted Barrel",
+            "Arrowhead Brake"
+          ],
+          "column2": [
+            "High-Caliber Rounds",
+            "Alloy Magazine"
+          ],
+          "perk1": [
+            "Repulsor Brace",
+            "Withering Gaze"
+          ],
+          "perk2": [
+            "Destabilizing Rounds",
+            "Mega Kill Clip"
+          ],
+          "origin_trait": [
+            "Accelerated Assault"
+          ]
+        },
+        "info": {
+          "rank": "",
+          "tier": "S",
+          "priority": "",
+          "role": "",
+          "purpose": "",
+          "tags": "",
+          "type": "",
+          "usage": "",
+          "source": "",
+          "notes": "one of the less favorable auto archetypes, but perk combos are solid and origin trait is pretty decent",
+          "description": "",
+          "alternatives": "",
+          "analysis": {
+            "roam": "",
+            "dps": "",
+            "day1": "",
+            "chall": "",
+            "speed": "",
+            "effect": "",
+            "flex": "",
+            "power": ""
+          }
+        }
+      },
       "Scathelocke": {
         "weapon_name": "Scathelocke",
         "version": "",
@@ -3170,7 +3170,7 @@
         },
         "info": {
           "rank": "",
-          "tier": "A",
+          "tier": "S",
           "priority": "",
           "role": "",
           "purpose": "",
@@ -7084,6 +7084,53 @@
           }
         }
       },
+      "Ancient Gospel": {
+        "weapon_name": "Ancient Gospel",
+        "version": "",
+        "perks": {
+          "column1": [
+            "Fluted Barrel"
+          ],
+          "column2": [
+            "Alloy Magazine"
+          ],
+          "perk1": [
+            "Destabilizing Rounds",
+            "Repulsor Brace"
+          ],
+          "perk2": [
+            "Explosive Payload",
+            "Demoralize"
+          ],
+          "origin_trait": [
+            "Photoinhibition"
+          ]
+        },
+        "info": {
+          "rank": "",
+          "tier": "S",
+          "priority": "",
+          "role": "",
+          "purpose": "",
+          "tags": "",
+          "type": "",
+          "usage": "",
+          "source": "",
+          "notes": "solid origin given barrier intrinsic, Repulsor + EP solid with artifact support",
+          "description": "",
+          "alternatives": "",
+          "analysis": {
+            "roam": "",
+            "dps": "",
+            "day1": "",
+            "chall": "",
+            "speed": "",
+            "effect": "",
+            "flex": "",
+            "power": ""
+          }
+        }
+      },
       "Exalted Truth": {
         "weapon_name": "Exalted Truth",
         "version": "",
@@ -8155,53 +8202,6 @@
           "usage": "",
           "source": "",
           "notes": "decent archetype, not a great user of Heal Clip, splash options are decent",
-          "description": "",
-          "alternatives": "",
-          "analysis": {
-            "roam": "",
-            "dps": "",
-            "day1": "",
-            "chall": "",
-            "speed": "",
-            "effect": "",
-            "flex": "",
-            "power": ""
-          }
-        }
-      },
-      "Ancient Gospel": {
-        "weapon_name": "Ancient Gospel",
-        "version": "",
-        "perks": {
-          "column1": [
-            "Fluted Barrel"
-          ],
-          "column2": [
-            "Alloy Magazine"
-          ],
-          "perk1": [
-            "Destabilizing Rounds",
-            "Repulsor Brace"
-          ],
-          "perk2": [
-            "Explosive Payload",
-            "Demoralize"
-          ],
-          "origin_trait": [
-            "Photoinhibition"
-          ]
-        },
-        "info": {
-          "rank": "",
-          "tier": "B",
-          "priority": "",
-          "role": "",
-          "purpose": "",
-          "tags": "",
-          "type": "",
-          "usage": "",
-          "source": "",
-          "notes": "not bad besides lacking proper void combo, solid archetype and decent origin",
           "description": "",
           "alternatives": "",
           "analysis": {
