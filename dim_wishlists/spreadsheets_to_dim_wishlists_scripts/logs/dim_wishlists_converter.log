@@ -232076,3 +232076,11 @@
     2026-12-16 18:32:41,219 [INFO] -> 🎉 Wishlist file isolated and successfully written: 'dim_wishlists/aegis_endgame_spreadsheet_dim_wishlist.txt' (10682 lines)
       2026-12-16 18:32:41,219 [INFO] ->   🏷️  Flagged 'aegis_endgame' for splitter (wishlist_split_required = True)
   2026-12-16 18:32:41,220 [INFO] -> State tracker synchronized. Flags committed to file: 'local_version_state.json'
+2026-12-17 03:59:33,597 [INFO] -> ================================================================================
+2026-12-17 03:59:33,597 [INFO] -> 🚀 Launching Isolated DIM Wishlist Text Generation Pipeline...
+2026-12-17 03:59:33,597 [INFO] -> ================================================================================
+  2026-12-17 03:59:33,597 [INFO] -> Loading processed Bungie manifest database maps into memory...
+  2026-12-17 03:59:33,652 [INFO] -> Skip Condition Met: File 'aegis_endgame_spreadsheet_data_scraped.json' has no update required and wishlist output file already exists. Skipping.
+  2026-12-17 03:59:33,653 [INFO] -> Skip Condition Met: File 'aegis_boss-damage_spreadsheet_data_scraped.json' has no update required and wishlist output file already exists. Skipping.
+  2026-12-17 03:59:33,653 [INFO] -> Skip Condition Met: File 'aegis_speedrunner_spreadsheet_data_scraped.json' has no update required and wishlist output file already exists. Skipping.
+  2026-12-17 03:59:33,653 [INFO] -> Pipeline execution completed. No state changes needed updating.
