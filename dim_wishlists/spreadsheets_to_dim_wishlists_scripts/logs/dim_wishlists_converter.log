@@ -232092,3 +232092,11 @@
   2026-12-17 14:45:53,459 [INFO] -> Skip Condition Met: File 'aegis_boss-damage_spreadsheet_data_scraped.json' has no update required and wishlist output file already exists. Skipping.
   2026-12-17 14:45:53,459 [INFO] -> Skip Condition Met: File 'aegis_speedrunner_spreadsheet_data_scraped.json' has no update required and wishlist output file already exists. Skipping.
   2026-12-17 14:45:53,459 [INFO] -> Pipeline execution completed. No state changes needed updating.
+2026-12-17 20:10:33,557 [INFO] -> ================================================================================
+2026-12-17 20:10:33,557 [INFO] -> 🚀 Launching Isolated DIM Wishlist Text Generation Pipeline...
+2026-12-17 20:10:33,557 [INFO] -> ================================================================================
+  2026-12-17 20:10:33,557 [INFO] -> Loading processed Bungie manifest database maps into memory...
+  2026-12-17 20:10:33,607 [INFO] -> Skip Condition Met: File 'aegis_endgame_spreadsheet_data_scraped.json' has no update required and wishlist output file already exists. Skipping.
+  2026-12-17 20:10:33,607 [INFO] -> Skip Condition Met: File 'aegis_boss-damage_spreadsheet_data_scraped.json' has no update required and wishlist output file already exists. Skipping.
+  2026-12-17 20:10:33,607 [INFO] -> Skip Condition Met: File 'aegis_speedrunner_spreadsheet_data_scraped.json' has no update required and wishlist output file already exists. Skipping.
+  2026-12-17 20:10:33,607 [INFO] -> Pipeline execution completed. No state changes needed updating.
