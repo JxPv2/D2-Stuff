@@ -6,12 +6,12 @@
       "workbooks": {
         "Changelog": {
           "local_saved_hash": "e68b542e5eee519168e58f99de657cb817f88a78725aababe59e320d265d58d7",
-          "last_check": "2026-12-22T04:57:20.655534+00:00",
+          "last_check": "2026-12-22T15:26:38.204445+00:00",
           "workbook_scrape_update_required": false
         },
         "Equipment (WIP)": {
           "local_saved_hash": "544d51357cb312855c4f8135f6d002f2e64016221add206b2bb7ab7e3cd6263e",
-          "last_check": "2026-12-22T04:57:20.602187+00:00",
+          "last_check": "2026-12-22T15:26:38.266236+00:00",
           "workbook_scrape_update_required": false
         }
       }
@@ -22,7 +22,7 @@
       "workbooks": {
         "Weapons": {
           "local_saved_hash": "0b8d837e1ab21159fb2d1f76c8a6a4bd8225cbe34b86ea77294c4faccea2ea1a",
-          "last_check": "2026-12-22T04:57:21.059790+00:00",
+          "last_check": "2026-12-22T15:26:38.763349+00:00",
           "workbook_scrape_update_required": false
         }
       }
@@ -33,127 +33,127 @@
       "workbooks": {
         "Status": {
           "local_saved_hash": "a387f3979d7de9e064462c2405764686c2ea1cdc67ba88d93d967d3691c29d9c",
-          "last_check": "2026-12-22T04:57:21.460444+00:00",
+          "last_check": "2026-12-22T15:26:39.486659+00:00",
           "workbook_scrape_update_required": false
         },
         "Changelog": {
           "local_saved_hash": "65539b237c0960c3c4a908148b7eccb79d1b904fa9fc4ff22d977178849010ad",
-          "last_check": "2026-12-22T04:57:21.531559+00:00",
+          "last_check": "2026-12-22T15:26:39.468466+00:00",
           "workbook_scrape_update_required": false
         },
         "Shopping List": {
           "local_saved_hash": "288ba923914766bf06b91325019b64fd4befa580dfb3c6f9a0dc916247c51244",
-          "last_check": "2026-12-22T04:57:21.527988+00:00",
+          "last_check": "2026-12-22T15:26:39.494402+00:00",
           "workbook_scrape_update_required": false
         },
         "Autos": {
           "local_saved_hash": "8e6e9b4dee3b7897d2e5ac9d838c82404ac70558e1db2a32082f0b74e2ddf291",
-          "last_check": "2026-12-22T04:57:21.449963+00:00",
+          "last_check": "2026-12-22T15:26:39.490184+00:00",
           "workbook_scrape_update_required": false
         },
         "Bows": {
           "local_saved_hash": "9ed3d98a71445e88b7fcd9ff7fcdf2d335a32edac1ebba664bbd59510888fb1c",
-          "last_check": "2026-12-22T04:57:21.888098+00:00",
+          "last_check": "2026-12-22T15:26:39.918436+00:00",
           "workbook_scrape_update_required": false
         },
         "HCs": {
           "local_saved_hash": "51632f126ac54272c1e18a214d276cad410fa6c8bf6933f3c75e83e3cea2fddc",
-          "last_check": "2026-12-22T04:57:21.873172+00:00",
+          "last_check": "2026-12-22T15:26:39.956363+00:00",
           "workbook_scrape_update_required": false
         },
         "Pulses": {
           "local_saved_hash": "e9d4c4bb2438933bafb78008e2a54e85cc03f63d1b4c11c12f0605461ebbac34",
-          "last_check": "2026-12-22T04:57:21.960707+00:00",
+          "last_check": "2026-12-22T15:26:39.907648+00:00",
           "workbook_scrape_update_required": false
         },
         "Scouts": {
           "local_saved_hash": "bc3e2f5d243a779b8048d7ff848e5ab5dab1595642d30199c9e7bbd876d28393",
-          "last_check": "2026-12-22T04:57:21.948992+00:00",
+          "last_check": "2026-12-22T15:26:39.944634+00:00",
           "workbook_scrape_update_required": false
         },
         "Sidearms": {
           "local_saved_hash": "573f8ae4f9ca3e8c261b5636fffa783b34d8c31e7d017d200e02ea1b46868697",
-          "last_check": "2026-12-22T04:57:22.341071+00:00",
+          "last_check": "2026-12-22T15:26:40.316605+00:00",
           "workbook_scrape_update_required": false
         },
         "SMGs": {
           "local_saved_hash": "53fc0f724c70f81a035cf7f80fa01f00b6d2a29593cf890de3a60bd2417e649e",
-          "last_check": "2026-12-22T04:57:22.271144+00:00",
+          "last_check": "2026-12-22T15:26:40.372879+00:00",
           "workbook_scrape_update_required": false
         },
         "BGLs": {
           "local_saved_hash": "52ff7758a1c9b61635710a5ecda13b639e28bddc3752ca9769d354975b27d742",
-          "last_check": "2026-12-22T04:57:22.382687+00:00",
+          "last_check": "2026-12-22T15:26:40.344647+00:00",
           "workbook_scrape_update_required": false
         },
         "Fusions": {
           "local_saved_hash": "ee6c78558625448c0b302b3243162a03b23d874305f4765db20a4f33a4d1adf9",
-          "last_check": "2026-12-22T04:57:22.322034+00:00",
+          "last_check": "2026-12-22T15:26:40.405174+00:00",
           "workbook_scrape_update_required": false
         },
         "Glaives": {
           "local_saved_hash": "af0893c535a6f1d64b8fb6e28ebfd101622dba18506a43d8f2bee07842d0c748",
-          "last_check": "2026-12-22T04:57:22.679254+00:00",
+          "last_check": "2026-12-22T15:26:40.710195+00:00",
           "workbook_scrape_update_required": false
         },
         "Shotguns": {
           "local_saved_hash": "269f4340e221f1fbf27b8ff7df66551b7b9f53aefb894603948b73e7d5b847ec",
-          "last_check": "2026-12-22T04:57:22.775956+00:00",
+          "last_check": "2026-12-22T15:26:40.805474+00:00",
           "workbook_scrape_update_required": false
         },
         "Snipers": {
           "local_saved_hash": "a0bfb2c5197ded80a9261da8e05ce2501fd51765b078251d286dbf64d9aae2e6",
-          "last_check": "2026-12-22T04:57:22.765006+00:00",
+          "last_check": "2026-12-22T15:26:40.762302+00:00",
           "workbook_scrape_update_required": false
         },
         "Rocket Sidearms": {
           "local_saved_hash": "5a06bdc519c31a59fde86e3f29a91ec4a1c5ceea78f6306465ae916976e20fb9",
-          "last_check": "2026-12-22T04:57:22.815852+00:00",
+          "last_check": "2026-12-22T15:26:40.842283+00:00",
           "workbook_scrape_update_required": false
         },
         "Traces": {
           "local_saved_hash": "4ec3fe92386273a055d3bf69a7f6ace2dafd7861e6ed2472703056d36dfe1286",
-          "last_check": "2026-12-22T04:57:23.075878+00:00",
+          "last_check": "2026-12-22T15:26:41.117371+00:00",
           "workbook_scrape_update_required": false
         },
         "HGLs": {
           "local_saved_hash": "f49178cc420e1b827793e265748988fbe32c7c7fe7817250acb65ce43f688bf6",
-          "last_check": "2026-12-22T04:57:23.156152+00:00",
+          "last_check": "2026-12-22T15:26:41.151999+00:00",
           "workbook_scrape_update_required": false
         },
         "LFRs": {
           "local_saved_hash": "3c306a2dd1d5e9eb946814dfe522005aba903a0c617665557a1e062565d668f1",
-          "last_check": "2026-12-22T04:57:23.212658+00:00",
+          "last_check": "2026-12-22T15:26:41.230181+00:00",
           "workbook_scrape_update_required": false
         },
         "LMGs": {
           "local_saved_hash": "ca180377bbbbe351ee2bb4b9f1f4ad98c1529f58088b90599855fb951754d1cf",
-          "last_check": "2026-12-22T04:57:23.226579+00:00",
+          "last_check": "2026-12-22T15:26:41.270169+00:00",
           "workbook_scrape_update_required": false
         },
         "Rockets": {
           "local_saved_hash": "40e800048a8e032ddd8a897d34c8b98d1901b0bbc39f0503f1f693783ebcad34",
-          "last_check": "2026-12-22T04:57:23.486319+00:00",
+          "last_check": "2026-12-22T15:26:41.530312+00:00",
           "workbook_scrape_update_required": false
         },
         "Swords": {
           "local_saved_hash": "7628331d832aae12cd073250c3529bade881801c6fbdbc18fbac76127c3c9bd2",
-          "last_check": "2026-12-22T04:57:23.588117+00:00",
+          "last_check": "2026-12-22T15:26:41.556830+00:00",
           "workbook_scrape_update_required": false
         },
         "Other": {
           "local_saved_hash": "70d75a6d59c5d656d71a74e06f2c27adf946abd41b71b3f5dcfe8071e1a01376",
-          "last_check": "2026-12-22T04:57:23.576877+00:00",
+          "last_check": "2026-12-22T15:26:41.606849+00:00",
           "workbook_scrape_update_required": false
         },
         "Exotic Weapons": {
           "local_saved_hash": "9ff74ecd2ec86ffbf1d74b1eb4935bf459d18654a886192e15334b24aaf6e4ed",
-          "last_check": "2026-12-22T04:57:23.674561+00:00",
+          "last_check": "2026-12-22T15:26:41.712704+00:00",
           "workbook_scrape_update_required": false
         },
         "Exotic Armor (ignore)": {
           "local_saved_hash": "abbc19f28ed0bc3bd0e693fcbdac1e048ad1350efd4e60053af1b68870a8558f",
-          "last_check": "2026-12-22T04:57:24.257753+00:00",
+          "last_check": "2026-12-22T15:26:41.964681+00:00",
           "workbook_scrape_update_required": false
         }
       }
@@ -164,6 +164,6 @@
     "bungie_manifest_download_required": false,
     "bungie_manifest_compile_required": false,
     "local_saved_version": "245114.26.10.13.2000-1-bnet.66137",
-    "last_check": "2026-12-22T04:57:20.069397+00:00"
+    "last_check": "2026-12-22T15:26:37.678779+00:00"
   }
 }
