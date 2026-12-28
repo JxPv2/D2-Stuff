@@ -8710,3 +8710,27 @@
   2026-12-28 03:59:42,418 [INFO] ->   Failed: None
   2026-12-28 03:59:42,418 [INFO] -> ================================================================================
   2026-12-28 03:59:42,419 [INFO] -> 🎉 All pipeline stages completed successfully.
+2026-12-28 18:21:02,049 [INFO] -> ================================================================================
+2026-12-28 18:21:02,049 [INFO] -> 🚀 Launching Full Pipeline Execution...
+2026-12-28 18:21:02,049 [INFO] -> ================================================================================
+  2026-12-28 18:21:02,049 [INFO] -> ▶️  Starting stage: Version State Check
+  2026-12-28 18:21:07,606 [INFO] -> ✅ Stage completed successfully: Version State Check
+  2026-12-28 18:21:07,606 [INFO] -> ▶️  Starting stage: Bungie Manifest Download
+  2026-12-28 18:21:07,720 [INFO] -> ✅ Stage completed successfully: Bungie Manifest Download
+  2026-12-28 18:21:07,721 [INFO] -> ▶️  Starting stage: Boss Damage Scraper
+  2026-12-28 18:21:07,779 [INFO] -> ✅ Stage completed successfully: Boss Damage Scraper
+  2026-12-28 18:21:07,779 [INFO] -> ▶️  Starting stage: Speedrunner Scraper
+  2026-12-28 18:21:07,836 [INFO] -> ✅ Stage completed successfully: Speedrunner Scraper
+  2026-12-28 18:21:07,836 [INFO] -> ▶️  Starting stage: Endgame Scraper
+  2026-12-28 18:21:07,893 [INFO] -> ✅ Stage completed successfully: Endgame Scraper
+  2026-12-28 18:21:07,893 [INFO] -> ▶️  Starting stage: DIM Wishlist Converter
+  2026-12-28 18:21:08,045 [INFO] -> ✅ Stage completed successfully: DIM Wishlist Converter
+  2026-12-28 18:21:08,045 [INFO] -> ▶️  Starting stage: DIM Wishlist Splitter
+  2026-12-28 18:21:08,122 [INFO] -> ✅ Stage completed successfully: DIM Wishlist Splitter
+  2026-12-28 18:21:08,123 [INFO] -> ================================================================================
+  2026-12-28 18:21:08,123 [INFO] -> 📊 Pipeline Execution Summary
+  2026-12-28 18:21:08,123 [INFO] -> ================================================================================
+  2026-12-28 18:21:08,123 [INFO] ->   Completed (7): Version State Check, Bungie Manifest Download, Boss Damage Scraper, Speedrunner Scraper, Endgame Scraper, DIM Wishlist Converter, DIM Wishlist Splitter
+  2026-12-28 18:21:08,123 [INFO] ->   Failed: None
+  2026-12-28 18:21:08,123 [INFO] -> ================================================================================
+  2026-12-28 18:21:08,123 [INFO] -> 🎉 All pipeline stages completed successfully.
