@@ -2130,3 +2130,7 @@
 2026-12-29 05:23:07,753 [INFO] [aegis_endgame] -> 🚀 Initializing Data Extraction Pipeline Engine: [aegis_endgame]
 2026-12-29 05:23:07,753 [INFO] [aegis_endgame] -> ================================================================================
   2026-12-29 05:23:07,754 [INFO] [aegis_endgame] -> 🟩 All endgame workbook profiles match local registry maps. Scraping skipped.
+2026-12-29 16:06:18,474 [INFO] [aegis_endgame] -> ================================================================================
+2026-12-29 16:06:18,474 [INFO] [aegis_endgame] -> 🚀 Initializing Data Extraction Pipeline Engine: [aegis_endgame]
+2026-12-29 16:06:18,474 [INFO] [aegis_endgame] -> ================================================================================
+  2026-12-29 16:06:18,475 [INFO] [aegis_endgame] -> 🟩 All endgame workbook profiles match local registry maps. Scraping skipped.
