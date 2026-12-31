@@ -4562,3 +4562,14 @@
   2026-12-30 21:44:36,010 [INFO] -> ================================================================================
   2026-12-30 21:44:36,010 [INFO] -> Wishlist Splitter complete (no-op — nothing to process).
   2026-12-30 21:44:36,010 [INFO] -> ================================================================================
+2026-12-31 04:29:11,559 [INFO] -> ================================================================================
+2026-12-31 04:29:11,559 [INFO] -> 🚀 Starting Wishlist Splitter...
+2026-12-31 04:29:11,559 [INFO] -> ================================================================================
+  2026-12-31 04:29:11,560 [INFO] -> 📋 No split flags found in state. Checking for missing output files...
+  2026-12-31 04:29:11,575 [INFO] ->   ⏭️  Skipping aegis_boss-damage (no changes and all outputs exist)
+  2026-12-31 04:29:11,575 [INFO] ->   ⏭️  Skipping aegis_speedrunner (no changes and all outputs exist)
+  2026-12-31 04:29:11,575 [INFO] ->   ⏭️  Skipping aegis_endgame (no changes and all outputs exist)
+  2026-12-31 04:29:11,575 [INFO] -> No state flags were modified.
+  2026-12-31 04:29:11,575 [INFO] -> ================================================================================
+  2026-12-31 04:29:11,575 [INFO] -> Wishlist Splitter complete (no-op — nothing to process).
+  2026-12-31 04:29:11,575 [INFO] -> ================================================================================
